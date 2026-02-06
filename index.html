@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <title>Ip Calculator</title>
+</head>
+
+<body>
+    <h1 class="h1 offset-4 mt-5">Ip Calculator</h1><br><br>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-10">
+                <input id="ipAddress" type="text" class="form-control container"
+                    placeholder="input ip and subnet EG. 192.168.1.1/24" value=""> <br><br>
+            </div>
+            <div class="col">
+                <button id="btnCalculate" class="btn btn-info">Calculate</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- First Row -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-6 bg-info border border-5 border-white">
+                <br><br>
+                <label class="container  border border-3-white w-100"><strong>Masks</strong></label> <br><br><br>
+                <div class="row">
+                    <div class="col">
+                        <label for=""><strong>Subnet Mask</strong></label><br><br><br>
+                        <label for=""><strong>Wildcard Mask</strong></label><br><br><br>
+                    </div>
+                    <div class="col">
+                        <input id="subnetMask" type="text" class="form-control container-sm"><br>
+                        <input id="wildcardMask" type="text" class="form-control container-sm">
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col-6 bg-info border border-5 border-white">
+                <br><br>
+                <label class="container   border border-3-white w-100" for=""><strong>Host</strong></label>
+                <br><br><br>
+
+                <div class="row ">
+                    <div class="col">
+                        <label for=""><strong>First Host</strong></label><br><br><br>
+                        <label for=""><strong>Last Host</strong></label><br><br><br>
+                    </div>
+                    <div class="col">
+                        <input id="firstHost" type="text" class="form-control container-sm"><br>
+                        <input id="lastHost" type="text" class="form-control container-sm">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br><br>
+
+    <!-- Second Row -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-6 bg-info border border-5 border-white">
+                <br><br>
+                <label class="container  border border-3-white w-100"><strong>Addresses</strong></label> <br><br><br>
+                <div class="row">
+                    <div class="col">
+                        <label for=""><strong>Newtork Address</strong></label><br><br><br>
+                        <label for=""><strong>Broadcast Address</strong></label><br><br><br>
+                    </div>
+                    <div class="col">
+                        <input id="networkAddress" type="text" class="form-control container-sm"><br>
+                        <input id="broadcastAddress" type="text" class="form-control container-sm">
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col-6 bg-info border border-5 border-white">
+                <br><br>
+                <label class="container  border border-3-white w-100" for=""><strong>Subnet</strong></label>
+                <br><br><br>
+
+                <div class="row ">
+                    <div class="col">
+                        <label for=""><strong>Subnet Bits</strong></label><br><br><br>
+                        <label for=""><strong>Assignable Hosts</strong></label><br><br><br>
+                    </div>
+                    <div class="col">
+                        <input id="subnetBits" type="text" class="form-control container-sm"><br>
+                        <input id="assignableHosts" type="text" class="form-control container-sm">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br><br><br>
+
+
+
+    <div class="bg-success container rounded text-center">
+        <br><br><br>
+        <strong class="h3 text-white">Vaša ip adresa je: </strong><span class="text-white fw-bolder h3"
+            id="publicAddress"></span>
+        <br><br><br><br>
+    </div>
+
+    <br><br>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
